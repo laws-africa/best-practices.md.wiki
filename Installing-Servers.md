@@ -23,3 +23,4 @@
 5. [Install dokku](http://dokku.viewdocs.io/dokku/getting-started/installation/#installing-the-latest-stable-version) and make sure you finish installation to clean up the web-public installer or [manually remove the installer](https://github.com/dokku/dokku/blob/master/contrib/dokku-installer.py#L151)
 6. `echo laws.africa > /home/dokku/VHOST`
 7. Setup `/home/dokku/.ssh/authorized_keys` to reflect an existing installation so we can all ssh in as the dokku user
+8. Install lets-encrypt: `sudo dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git`
