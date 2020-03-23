@@ -11,6 +11,7 @@
 1. Start with the latest Ubuntu LTS release (currently 18.04)
 2. Use the community EBS, HVM image from Amazon
 3. Install 2GB of swap space as per https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04
+4. Install a sane locale: `sudo locale-gen en_GB.UTF-8; sudo update-locale`
 4. Set `vm.overcommit_memory=1` with `sudo sysctl vm.overcommit_memory=1` and also set it at the end of `/etc/sysctl.conf` [ref](https://redis.io/topics/faq#background-saving-fails-with-a-fork-error-under-linux-even-if-i-have-a-lot-of-free-ram) and [ref](https://serverfault.com/questions/606185/how-does-vm-overcommit-memory-work)
 4. Set a useful hostname
 
