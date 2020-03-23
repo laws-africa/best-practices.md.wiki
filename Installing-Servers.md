@@ -24,3 +24,12 @@
 6. `echo laws.africa > /home/dokku/VHOST`
 7. Setup `/home/dokku/.ssh/authorized_keys` to reflect an existing installation so we can all ssh in as the dokku user
 8. Install lets-encrypt: `sudo dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git`
+9. Install AWS host monitoring:
+
+```
+wget https://s3.amazonaws.com/amazoncloudwatch-agent/ubuntu/amd64/latest/amazon-cloudwatch-agent.deb
+sudo dpkg -i -E ./amazon-cloudwatch-agent.deb
+# copy aws-cw-agent-config.json from another host
+# start the service
+sudo amazon-cloudwatch-agent-ctl -a fetch-config -m ec2 -c file:aws-cw-agent-config.json -s
+```
