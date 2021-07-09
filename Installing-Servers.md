@@ -8,7 +8,7 @@
 
 ## Creating a new server
 
-1. Start with the latest Ubuntu LTS release (currently 18.04)
+1. Start with the latest Ubuntu LTS release (currently 20.04)
 2. Use the community EBS, HVM image from Amazon
 3. Install 2GB of swap space as per https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04
 4. Install a sane locale: `sudo locale-gen en_GB.UTF-8; sudo update-locale`
