@@ -39,6 +39,6 @@ sudo amazon-cloudwatch-agent-ctl -a fetch-config -m ec2 -c file:aws-cw-agent-con
 10. Setup dokku logging to ship logs to AWS Cloudwatch Logs:
 
 ```
-dokku logs:set --global vector-sink "aws_cloudwatch_logs://?stream_name={{container_name}}&group_name=dokku/{{label.com.dokku.app-name}}&encoding[codec]=text&region=eu-west-1"
+dokku logs:set --global vector-sink "aws_cloudwatch_logs://?stream_name={{label.com.dokku.app-name}}.{{label.com.dokku.dyno}}&group_name=dokku/{{label.com.dokku.app-name}}&encoding[codec]=text&region=eu-west-1"
 dokku logs:vector-start
 ```
